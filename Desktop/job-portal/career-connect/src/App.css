@@ -1,0 +1,287 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fc;
+}
+
+.navbar {
+  background: linear-gradient(135deg,#74ebd5,#9face6);
+  color: white;
+  padding: 20px 50px;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+.navbar li {
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.navbar li:hover {
+  color: #fef08a;
+  transform: translateY(-2px);
+}
+
+
+.hero h2 {
+  font-size: 3rem;
+  color: #1e293b;
+}
+
+.hero p {
+  margin-top: 15px;
+  color: #64748b;
+  font-size: 1.1rem;
+}
+
+.search-box {
+  margin-top: 25px;
+  padding: 12px;
+  width: 350px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+.hero {
+  text-align: center;
+  padding: 70px 20px;
+  background: linear-gradient(
+    135deg,
+    #eff6ff,
+    #dbeafe
+  );
+  border-radius: 20px;
+  margin:20px;
+}
+
+.hero h2 {
+  font-size: 2.5rem;
+  color: #1e293b;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.search-box {
+  width: 350px;
+  padding: 14px;
+  border-radius: 12px;
+  border: 1px solid #dbeafe;
+  margin-right: 10px;
+}
+
+.search-btn {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 12px;
+  background: #60a5fa;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+.jobs-section {
+  padding: 50px;
+}
+
+.jobs-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.job-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.job-card {
+  background: white;
+  width: 280px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+.job-card h3 {
+  margin-bottom: 10px;
+}
+
+.apply-btn {
+  margin-top: 15px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #60a5fa;
+  color: white;
+  cursor: pointer;
+}
+.bookmark-btn {
+  margin-top: 10px;
+  margin-left: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #60a5fa;
+  color: white;
+  cursor: pointer;
+}
+.hero-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  width: 400px;
+  max-width: 90%;
+}
+
+.close-btn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  background: #60a5fa;
+  color: white;
+  cursor: pointer;
+}
+.saved-section {
+  padding: 50px;
+}
+
+.saved-section h2 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+.remove-btn {
+  margin-top: 10px;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 10px;
+  background: #ef4444;
+  color: white;
+  cursor: pointer;
+}
+.navbar {
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.job-card {
+  background: white;
+  width: 280px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.2);
+}
+.apply-btn,
+.bookmark-btn {
+  transition: 0.3s;
+}
+
+.apply-btn:hover,
+.bookmark-btn:hover {
+  transform: scale(1.05);
+}
+.remove-btn:hover {
+  background: #dc2626;
+  transform: scale(1.05);
+}
+body {
+  scroll-behavior: smooth;
+}
+.hero-banner {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin: 20px;
+}
+.location-filter {
+  color:white;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid #dbeafe;
+  background: #60a5fa;
+  cursor: pointer;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.location-filter:hover {
+  border-color: #60a5fa;
+  box-shadow: 0 0 10px rgba(96,165,250,0.3);
+}
+.search-box,
+.location-filter {
+   height: 45px;
+   border-radius: 12px;
+   padding: 0 14px;
+}
+.search-btn {
+  height: 45px;
+  display:flex;
+  align-items: center;
+}
+.hero-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.search-box,
+.location-filter {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #dbeafe;
+  outline: none;
+}
+
+.search-box {
+  width: 280px;
+}
+
+.location-filter {
+  width: 180px;
+}

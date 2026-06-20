@@ -8,11 +8,11 @@ const fetchJobs = async (query, location) => {
     method: "GET",
     url: "https://jsearch.p.rapidapi.com/search",
     params: {
-      query: '${query} in ${location}',
+      query: `${query} in ${location}`,
       page: "1",
       num_pages: "1",
       country: "in",
-      location: location,
+      
     },
     headers: {
       "X-RapidAPI-Key": "f142f5fb9cmsh8eac37f58da50c3p14db74jsn144339ac3bd5",
